@@ -1,16 +1,19 @@
-## Hi there 👋
+```                                                              .oMc
+                                                              .MMMMMP
+                                                            .MM888MM
+                                    `....                .MM88888MP
+                                      MMMMMMMMb.         d8MM8tt8MM
+                                       MM88888MMMMc `:' dMME8ttt8MM
+                                        MM88tt888EMMc:dMM8E88tt88MP
+                                         MM8ttt888EEM8MMEEE8E888MC
+                                         `MM888t8EEEM8MMEEE8t8888Mb
+                                          "MM88888tEM8"MME88ttt88MM
+                                           dM88ttt8EM8"MMM888ttt8MM
+                                           MM8ttt88MM" " "MMNICKMM"
+                                           3M88888MM"      "MMMP"
+                                            "MNICKM"
 
-<!--
-**qzero141-cell/qzero141-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> hi
+> i like music
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
